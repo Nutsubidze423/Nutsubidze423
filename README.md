@@ -1,75 +1,63 @@
-<div align="center">
+<p><a href="https://www.nutsubidze.dev"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Nutsubidze423/Nutsubidze423/output/city-phone.svg"><img width="100%" alt="Websites that win customers. CRMs that keep them. My last year on GitHub, drawn as a city at night in front of a red sun: every contribution is a lit window." src="https://raw.githubusercontent.com/Nutsubidze423/Nutsubidze423/output/city.svg"></picture></a></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Demetre%20Nutsubidze&fontSize=40&fontColor=e6edf3&fontAlignY=35&desc=Frontend%20Engineer%20%7C%20Tbilisi%2C%20Georgia&descAlignY=55&descColor=7d8590" />
+I'm Demetre, a web developer in Tbilisi. I build custom websites, CRMs and 3D interfaces for businesses anywhere. I design your homepage first, free, and you pay only if you like it.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Building+performant+web+experiences;3D+interfaces+with+Three.js;Clean+React+%26+Next.js+architecture;Open+to+frontend+roles+%F0%9F%9A%80)](https://git.io/typing-svg)
+**[See my work and prices at nutsubidze.dev](https://www.nutsubidze.dev)**
 
-</div>
+<br>
 
----
+<a href="https://sarke-nine.vercel.app"><img align="right" width="430" alt="An app window moving from a desktop screen to the laptop next to it" src="work/sarke.webp"></a>
 
-## Tech Stack
+### Sarke
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=58a6ff)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61dafb)
-![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=e6edf3)
-![Three.js](https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=f78510)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=06b6d4)
-![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=a371f7)
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=3fb950)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=f0533a)
+Two Windows PCs, one desk. Push the cursor past the edge of one screen and carry on working on the other, or drag a window across and it keeps running where it started.
 
----
+Written in C++20, free and open source. It has no encryption yet, so use it only on a network you trust.
 
-## Stats
+[Download Sarke](https://github.com/Nutsubidze423/Sarke/releases/latest) or [read the code](https://github.com/Nutsubidze423/Sarke)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nutsubidze423&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=7d8590&v=2" />
-</div>
+<br clear="all"><br>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Nutsubidze423/Nutsubidze423/output/stats.svg" alt="GitHub Stats" />
-</div>
+<a href="https://www.nutsubidze.dev/demos"><img align="right" width="430" alt="A glowing red sphere of particles that changes shape as it listens, thinks and speaks" src="work/eliza.webp"></a>
 
----
+### Eliza
 
-## Projects
+The voice assistant that runs my PC. I say what I want. She does it, asks before anything risky, and tells me when it's done.
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [DOS](https://github.com/Nutsubidze423/DOS) | Browser-based retro OS simulator with pixel-perfect terminal UI and keyboard navigation | TypeScript, CSS, Canvas |
-| [EkkoShop](https://github.com/Nutsubidze423/EkkoShop) | Full-featured tech e-commerce with product catalog and cart management | TypeScript, Next.js, Tailwind |
-| [RedSeem-Clothing](https://github.com/Nutsubidze423/RedSeem-Clothing) | Modern fashion e-commerce storefront | Next.js, TypeScript, Tailwind |
-| [Space-Tourism](https://github.com/Nutsubidze423/Space-Tourism) | 3D space tourism experience with interactive WebGL rendering | TypeScript, Three.js |
-| [Spectre](https://github.com/Nutsubidze423/Spectre) | Collaborative whiteboard canvas app | JavaScript, Canvas |
-| [Liven](https://github.com/Nutsubidze423/Liven) | Browser-based SVG editor | JavaScript, SVG |
-| [lifeos-dashboard](https://github.com/Nutsubidze423/lifeos-dashboard) | Personal productivity dashboard with habit tracking and contribution graph | Next.js, React, Tailwind |
-| [taskflow-cli](https://github.com/Nutsubidze423/taskflow-cli) | Task manager with priority, tags, and persistence | Next.js, React |
-| [snapgrid-gallery](https://github.com/Nutsubidze423/snapgrid-gallery) | Drag-and-drop image gallery with masonry layout and lightbox | JavaScript, HTML, CSS |
-| [cointrack-crypto](https://github.com/Nutsubidze423/cointrack-crypto) | Crypto tracker with CoinGecko API and Recharts | Next.js, React, Recharts |
-| [devbot-discord](https://github.com/Nutsubidze423/devbot-discord) | Discord bot management dashboard | Next.js, React |
-| [fitlog-workout](https://github.com/Nutsubidze423/fitlog-workout) | PWA workout tracker with timer and progress charts | Next.js, React, Tailwind |
-| [codesnip-manager](https://github.com/Nutsubidze423/codesnip-manager) | Code snippet manager with syntax highlighting and search | Next.js, React, PrismJS |
-| [typerush-game](https://github.com/Nutsubidze423/typerush-game) | Typing speed test game with WPM and leaderboard | JavaScript, HTML, CSS |
+She's private, but pieces of her run in your browser.
 
----
+[Play with the orb](https://www.nutsubidze.dev/demos)
 
-## Contribution Snake
+<br clear="all"><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nutsubidze423/Nutsubidze423/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nutsubidze423/Nutsubidze423/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Nutsubidze423/Nutsubidze423/output/github-snake.svg" />
-</picture>
+<a href="https://demetrenutsubidzeos.vercel.app"><img align="right" width="430" alt="A 3D retro computer that switches on, zooms into its screen and boots to a desktop" src="work/retro-computer.webp"></a>
 
----
+### PortfolioOS
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/demetre-nutsubidze/">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
-  </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Nutsubidze423&color=58a6ff&style=flat&label=profile+views" />
-</div>
+My portfolio inside an old computer. Press the power button and it boots to a desktop with a terminal, Paint, Minesweeper and all my projects.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer" />
+Built with Next.js and TypeScript.
+
+[Switch it on](https://demetrenutsubidzeos.vercel.app) or [read the code](https://github.com/Nutsubidze423/DOS)
+
+<br clear="all"><br>
+
+<a href="https://spacetourism-gules.vercel.app"><img align="right" width="430" alt="A spacecraft turning on its launch pad, with its orbits drawn in light around it" src="work/event-horizon.webp"></a>
+
+### Event Horizon
+
+A travel site for trips to space, in real-time 3D. It opens at the edge of a black hole, and the spacecraft turn on their launch pads.
+
+Built with Three.js and TypeScript.
+
+[Take the trip](https://spacetourism-gules.vercel.app) or [read the code](https://github.com/Nutsubidze423/Space-Tourism)
+
+<br clear="all"><br>
+
+### More to open
+
+[EkkoShop](https://ekkoshop.vercel.app) and [RedSeem](https://redseem.vercel.app) are online shops, one for tech and one for fashion. [Spectre](https://github.com/Nutsubidze423/Spectre) is a whiteboard for drawing together, and [Liven](https://github.com/Nutsubidze423/Liven) edits vector graphics in the browser.
+
+### Have something to build?
+
+[Tell me about it](https://www.nutsubidze.dev/#contact), or find me on [LinkedIn](https://www.linkedin.com/in/demetre-nutsubidze/).
